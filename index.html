@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Happy Birthday KHolola Tonia Zuma</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <main class="wrap">
+      <header class="hero" aria-label="Birthday message">
+        <div class="badge" aria-hidden="true">
+          <span class="badge__dot"></span>
+          <span class="badge__text">It’s your day</span>
+        </div>
+
+        <h1 class="title">
+          <span class="title__top">Happy Birthday</span>
+          <span class="title__name" aria-label="Name">KHolola Tonia Zuma</span>
+        </h1>
+
+        <p class="subtitle">
+          To my best friend — thank you for the laughs, the love, and the real vibes.
+          Today we celebrate <span class="shine">you</span>.
+        </p>
+
+        <div class="ctaRow">
+          <button class="btn btn--primary" id="btnParty" type="button">
+            Start the party
+          </button>
+          <button class="btn" id="btnWish" type="button">Make a wish</button>
+        </div>
+      </header>
+
+      <section class="card" aria-label="Photos">
+        <div class="frame" role="img" aria-label="Photo memory frame">
+          <img id="photo" alt="A photo of you and KHolola" />
+          <div class="frame__glow" aria-hidden="true"></div>
+          <div class="frame__label" aria-hidden="true">
+            <span class="frame__heart">❤</span>
+            <span class="frame__txt">Bestie moments</span>
+          </div>
+        </div>
+
+        <div class="note" aria-label="Note">
+          <h2 class="note__title">A little note</h2>
+          <p class="note__text" id="noteText">
+            May your year be full of blessings, glow-ups, new wins, and soft life energy.
+            Keep shining — you’re loved more than you know.
+          </p>
+          <div class="sig">
+            <span class="sig__line"></span>
+            <span class="sig__name" id="sigName">— from your best friend</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__mini">
+          Tip: click anywhere for extra sparkles.
+        </div>
+      </footer>
+    </main>
+
+    <div class="balloons" aria-hidden="true">
+      <span class="balloon b1"></span>
+      <span class="balloon b2"></span>
+      <span class="balloon b3"></span>
+      <span class="balloon b4"></span>
+      <span class="balloon b5"></span>
+    </div>
+
+    <dialog id="wish" class="wish" aria-label="Make a wish">
+      <form method="dialog" class="wish__inner">
+        <div class="wish__top">
+          <h3 class="wish__title">Make a wish</h3>
+          <button class="wish__x" value="close" aria-label="Close" type="submit">✕</button>
+        </div>
+
+        <p class="wish__hint">
+          Close your eyes for one second… then tap “Pop!”.
+        </p>
+
+        <div class="wish__actions">
+          <button class="btn btn--primary" id="btnPop" value="close" type="submit">
+            Pop!
+          </button>
+          <button class="btn" value="close" type="submit">Done</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
